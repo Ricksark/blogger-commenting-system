@@ -1,0 +1,29 @@
+ <!-- Begin #comments -->
+ <ItemPage>
+  <div id="comments">
+<BlogItemCommentsEnabled><a name="comments"></a>
+        <h4><$I18NNumComments$>:</h4>
+        <dl id="comments-block">
+          <$CommentPager$>
+      <BlogItemComments>
+      <dt class="comment-data" id="<$BlogCommentAnchorName$>"><a name="<$BlogCommentAnchorName$>"></a>
+        <$I18NAtCommentTimeWithPermalink$>,
+        <$I18NCommentAuthorSaid$>
+      </dt>
+      <dd class="comment-body">
+        <p><$BlogCommentBody$></p>
+  <$BlogCommentDeleteIcon$>
+      </dd>
+  </BlogItemComments>
+    <$CommentPager$>
+    </dl>
+<p class="comment-timestamp">
+    <$BlogItemCreate$>
+    </p>
+    <p id="postfeeds"><$BlogItemFeedLinks$></p>
+    </BlogItemCommentsEnabled>    
+<p style="padding-left:20px;">
+<a href="<$BlogURL$>">&lt;&lt; <$I18NHome$></a>
+    </p>
+    </div>
+</ItemPage>
